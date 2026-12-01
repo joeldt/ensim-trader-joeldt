@@ -56,3 +56,6 @@ tick,updated_at,product,signal,period,expected_move,money,units_held,reason
 397,2026-11-30T15:56:43Z,A,-0.478,48,-0.333,5557.95,1424.9,"baisse attendue, vente"
 397,2026-11-30T15:56:43Z,B,-0.609,96,-0.623,5557.95,510.0,"baisse attendue, vente"
 397,2026-11-30T15:56:43Z,C,0.59,24,0.205,5557.95,774.3,"hausse attendue, achat"
+398,2026-12-01T06:28:05Z,A,-0.557,48,-0.387,6543.52,1377.1,"baisse attendue, vente"
+398,2026-12-01T06:28:05Z,B,-0.621,96,-0.635,6543.52,449.1,"baisse attendue, vente"
+398,2026-12-01T06:28:05Z,C,0.426,24,0.147,6543.52,833.3,"hausse attendue, achat"
