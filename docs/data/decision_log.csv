@@ -125,3 +125,6 @@ tick,updated_at,product,signal,period,expected_move,money,units_held,reason
 421,2026-12-12T10:14:24Z,A,0.487,48,0.334,17364.71,432.1,"hausse attendue, achat"
 421,2026-12-12T10:14:24Z,B,-0.047,95,-0.049,17364.71,0.0,pas de mouvement net attendu
 421,2026-12-12T10:14:24Z,C,0.576,24,0.184,17364.71,670.7,"hausse attendue, achat"
+422,2026-12-13T02:09:40Z,A,0.565,48,0.387,17093.29,480.8,"hausse attendue, achat"
+422,2026-12-13T02:09:40Z,B,0.003,95,0.003,17093.29,0.0,pas de mouvement net attendu
+422,2026-12-13T02:09:40Z,C,0.409,24,0.13,17093.29,728.3,"hausse attendue, achat"
